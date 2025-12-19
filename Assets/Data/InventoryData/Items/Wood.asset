@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db823a0365c00fd47862b4a7bc75d33a, type: 3}
+  m_Name: Wood
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  itemID: wood
+  itemName: Wood
+  icon: {fileID: 21300000, guid: 36028a08777fe854f8191d97026f45aa, type: 3}
+  description: A basic resource gathered from trees, essential for crafting and making
+    fires.
+  isStackable: 1
+  maxStack: 99
+  isEquipable: 0
+  durabilityLossPerUse: 1
+  handPrefab: {fileID: 0}
+  type: 3
+  restoreHealth: 0
+  restoreHunger: 0
+  restoreThirst: 0
+  useTime: 3
+  attackDamage: 0
+  durability: 100
+  isCraftMaterial: 1
+  canCook: 0
+  cookResultItem: {fileID: 0}
+  cookTime: 5

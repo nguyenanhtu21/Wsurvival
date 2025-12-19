@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db823a0365c00fd47862b4a7bc75d33a, type: 3}
+  m_Name: Bolt
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  itemID: bolt
+  itemName: Bolt
+  icon: {fileID: 21300000, guid: e75dc97259ae7a949b3ac1ede7882c2e, type: 3}
+  description: bolt for crossbow
+  isStackable: 1
+  maxStack: 99
+  isEquipable: 0
+  durabilityLossPerUse: 1
+  handPrefab: {fileID: 8767823144687331890, guid: a27a985e90ce1f84897127457dbe681b, type: 3}
+  type: 5
+  restoreHealth: 0
+  restoreHunger: 0
+  restoreThirst: 0
+  useTime: 3
+  attackDamage: 50
+  durability: 100
+  isCraftMaterial: 0
+  canCook: 0
+  cookResultItem: {fileID: 0}
+  cookTime: 5

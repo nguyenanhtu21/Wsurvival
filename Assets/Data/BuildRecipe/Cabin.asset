@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7a2f0a2256df55146abfa61382ab2673, type: 3}
+  m_Name: Cabin
+  m_EditorClassIdentifier: Assembly-CSharp::BuildingRecipe
+  displayName: Cabin
+  displayImage: {fileID: 21300000, guid: 58ac08b2995086e4b86f3ab6315a8057, type: 3}
+  description: A cozy wooden cabin nestled in a quiet natural setting, offering warmth,
+    simplicity, and rustic charm
+  buildPrefab: {fileID: 7661778565841106240, guid: 573606aa53359ac4cba1883c36ca68ce, type: 3}
+  previewPrefab: {fileID: 7645178039402315282, guid: d38e5bbebf48a474d903ec258a319008, type: 3}
+  buildTime: 5
+  snapToGrid: 1
+  gridSize: 1
+  footprintSize: {x: 1, y: 1, z: 1}
+  ingredients:
+  - item: {fileID: 11400000, guid: 0285a0ae822de1544815846f5f6007ad, type: 2}
+    requiredAmount: 20
+  - item: {fileID: 11400000, guid: af2ab9efa88b94b419b80d8c6da6ee04, type: 2}
+    requiredAmount: 30

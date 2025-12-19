@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47103a526085fc54ebcea54cbd1a91f4, type: 3}
+  m_Name: Crafting Database
+  m_EditorClassIdentifier: Assembly-CSharp::CraftingDatabase
+  recipes:
+  - {fileID: 11400000, guid: ead7a49f5a2226b4d8fc1d4aef75cb47, type: 2}
+  - {fileID: 11400000, guid: 11ba076a4ddbeef4bbc8bc7e1741c309, type: 2}
+  - {fileID: 11400000, guid: 8156f966eb4bfd346af8e670de73684b, type: 2}
+  - {fileID: 11400000, guid: 32b9ef4ebdd303742951797374a90807, type: 2}
+  - {fileID: 11400000, guid: c6f3a6620a527084aa0b49bb1b57bbad, type: 2}
+  - {fileID: 11400000, guid: 1faca4b96bf21c847a31477de6560b4d, type: 2}
+  - {fileID: 11400000, guid: cef6ab301560095458e457c9c3cedeca, type: 2}
